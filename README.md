@@ -1,5 +1,7 @@
 # Mammoth Unity
 
+For the scene/character art update on this branch, see [Art review and Unity opening instructions](ArtReview/README.md).
+
 Unity receiver and test scene for the mammoth gesture mapping (settings revision `a74d9e1e785f`, exported 2026-11-26).
 
 The camera-driven gesture mapping (`Handoff/signals.py`, v3: left player = speed, center player = direction, right player = jump + grab) now reaches Unity one of two ways, picked by the `MammothStateReceiver.mode` field on the "Mammoth Systems" object in the scene:
